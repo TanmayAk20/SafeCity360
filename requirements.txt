@@ -1,0 +1,19 @@
+# SafeCity360 - Python Computer Vision Dependencies
+#
+# NOTE: Original notebook metadata indicates Python 3.11.0 was used during
+# development. Exact pinned versions could NOT be verified in this audit
+# environment because these ML packages are not currently installed here.
+# Install inside an isolated Python 3.11 virtual environment and run
+# `pip freeze` after verification if you wish to lock versions.
+#
+# dlib / face_recognition typically require CMake + C++ Build Tools (or a
+# compatible prebuilt wheel) on Windows.
+
+opencv-contrib-python
+numpy
+mysql-connector-python
+face_recognition
+dlib
+inference
+supervision
+python-dotenv
